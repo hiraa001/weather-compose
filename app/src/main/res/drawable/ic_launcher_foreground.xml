@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A sun behind a cloud, inside the adaptive-icon safe zone. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#FFC94A"
+        android:pathData="M48,40a14,14 0,1 1,28 0a14,14 0,1 1,-28 0z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M40,74h34a12,12 0,0 0,0 -24a16,16 0,0 0,-30 -2a13,13 0,0 0,-4 26z" />
+</vector>

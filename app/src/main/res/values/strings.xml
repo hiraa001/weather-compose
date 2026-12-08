@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Weather</string>
+
+    <string name="search_hint">Search for a city</string>
+    <string name="cd_clear_search">Clear search</string>
+    <string name="searching">Searching</string>
+    <string name="no_places">No places match that name</string>
+
+    <string name="empty_title">Find your weather</string>
+    <string name="empty_body">Search for a city to see its forecast.</string>
+    <string name="loading_forecast">Loading forecast</string>
+    <string name="retry">Try again</string>
+
+    <string name="error_network">No internet connection. Check your connection and try again.</string>
+    <string name="error_server">The weather service is not answering right now. Try again soon.</string>
+    <string name="error_unknown">Something went wrong. Try again.</string>
+
+    <string name="feels_like">Feels like %1$s</string>
+    <string name="humidity">Humidity %1$d%%</string>
+    <string name="wind">Wind %1$s</string>
+    <string name="updated_at">Updated %1$s</string>
+    <string name="offline_note">Offline. Showing the forecast from %1$s</string>
+    <string name="next_24_hours">Next 24 hours</string>
+    <string name="seven_day_forecast">7-day forecast</string>
+    <string name="today">Today</string>
+    <string name="now">Now</string>
+    <string name="rain_chance">%1$d%%</string>
+
+    <string name="unit_celsius">Celsius</string>
+    <string name="unit_fahrenheit">Fahrenheit</string>
+    <string name="cd_switch_unit">Switch to %1$s</string>
+    <string name="cd_current">%1$s now: %2$s, %3$s</string>
+    <string name="cd_hour">%1$s: %2$s, %3$s, %4$d percent chance of rain</string>
+    <string name="cd_day">%1$s: %2$s, high %3$s, low %4$s</string>
+</resources>

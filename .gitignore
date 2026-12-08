@@ -1,0 +1,13 @@
+# Gradle / Android build output
+build/
+.gradle/
+.kotlin/
+captures/
+*.apk
+*.aab
+
+# Local machine settings
+local.properties
+*.iml
+.idea/
+.DS_Store
